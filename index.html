@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harigopal | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- WELCOME SCREEN -->
+  <section id="welcome" class="welcome">
+    <div class="welcome-content">
+      <div class="welcome-tag">✦ PERSONAL PORTFOLIO</div>
+      <h1>Hi, I'm <span>D S S Harigopal</span></h1>
+      <h2>Turning Ideas Into Digital Reality.</h2>
+      <p>Welcome to my creative and technical world.</p>
+
+      <div class="mode-container">
+        <button class="mode-card creative" onclick="enterPortfolio('creative')">
+          <span class="mode-icon">🎨</span>
+          <h3>Colorful Creative Mode</h3>
+          <p>Explore my creativity, designs and digital projects.</p>
+          <span class="mode-link">Explore Portfolio ↗</span>
+        </button>
+
+        <button class="mode-card developer" onclick="enterPortfolio('developer')">
+          <span class="mode-icon">💻</span>
+          <h3>Developer Mode</h3>
+          <p>Explore my coding journey, AI projects and technology.</p>
+          <span class="mode-link">Explore Portfolio ↗</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN PORTFOLIO -->
+  <main id="portfolio" class="hidden">
+
+    <nav class="navbar">
+      <a href="#" class="logo" onclick="showHome()">HG<span>.</span></a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="theme-btn" onclick="toggleTheme()">◐ Theme</button>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero section">
+      <div class="hero-text">
+        <span class="eyebrow">HELLO, WELCOME TO MY WORLD</span>
+        <h1>Building <span>Smart</span><br>Digital Experiences.</h1>
+        <p>
+          I'm D S S Harigopal, an AI & Data Science graduate
+          passionate about Python, Artificial Intelligence,
+          Generative AI and web development.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="primary-btn">Explore My Work ↗</a>
+          <a href="#contact" class="outline-btn">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-symbol">HG</div>
+        <div class="floating-card card-one">🤖 AI Developer</div>
+        <div class="floating-card card-two">🐍 Python</div>
+        <div class="floating-card card-three">✦ Creative Thinker</div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-heading">
+        <span class="eyebrow">MY WORK</span>
+        <h2>Featured <span>Projects</span></h2>
+        <p>Explore the ideas I've transformed into real projects.</p>
+      </div>
+      <div id="projectGrid" class="project-grid"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-section">
+      <div class="section-heading">
+        <span class="eyebrow">GET TO KNOW ME</span>
+        <h2>About <span>Me</span></h2>
+      </div>
+      <div class="about-card">
+        <div class="about-avatar">HG</div>
+        <div>
+          <h3>D S S Harigopal</h3>
+          <p class="about-role">AI & Data Science Graduate | Developer</p>
+          <p>
+            I am passionate about building useful digital solutions
+            using Python, SQL, Artificial Intelligence and modern web
+            technologies. I enjoy exploring new technologies, solving
+            problems and turning ideas into practical applications.
+          </p>
+          <p>
+            My interests include Generative AI, Agentic AI,
+            machine learning, data analytics and creative digital work.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-heading">
+        <span class="eyebrow">WHAT I WORK WITH</span>
+        <h2>My <span>Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">🐍 <h3>Python</h3><p>Programming & Logic</p></div>
+        <div class="skill-card">🗄️ <h3>SQL</h3><p>Database Management</p></div>
+        <div class="skill-card">🤖 <h3>AI / ML</h3><p>Machine Learning</p></div>
+        <div class="skill-card">✨ <h3>Generative AI</h3><p>LLM Applications</p></div>
+        <div class="skill-card">🧠 <h3>Agentic AI</h3><p>AI Agents & Automation</p></div>
+        <div class="skill-card">🌐 <h3>Web Development</h3><p>HTML, CSS & JavaScript</p></div>
+        <div class="skill-card">📊 <h3>Power BI</h3><p>Data Visualization</p></div>
+        <div class="skill-card">🎬 <h3>Content Creation</h3><p>Creative Digital Content</p></div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="section-heading">
+        <span class="eyebrow">WHAT I CAN DO</span>
+        <h2>My <span>Services</span></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card"><span>💻</span><h3>Website Development</h3><p>Responsive and modern websites for personal brands and businesses.</p></div>
+        <div class="service-card"><span>🤖</span><h3>AI Solutions</h3><p>AI-powered applications, chatbots and automation ideas.</p></div>
+        <div class="service-card"><span>📊</span><h3>Data Analytics</h3><p>Data analysis, dashboards and meaningful visual insights.</p></div>
+        <div class="service-card"><span>🎨</span><h3>Creative Digital Work</h3><p>Digital content, promotional creatives and visual design.</p></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+      <span class="eyebrow">LET'S CONNECT</span>
+      <h2>Have an Idea? Let's <span>Build It.</span></h2>
+      <p>I'm open to opportunities, collaborations and creative projects.</p>
+      <a class="primary-btn" href="mailto:harigopaldss555@gmail.com">Email Me ↗</a>
+      <p class="email">harigopaldss555@gmail.com</p>
+    </section>
+
+    <footer>© 2026 D S S Harigopal. Designed with creativity & technology.</footer>
+  </main>
+
+  <!-- FULL PROJECT SHOWCASE -->
+  <section id="projectDetail" class="project-detail hidden">
+    <nav class="navbar">
+      <a href="#" class="logo" onclick="showHome()">HG<span>.</span></a>
+      <button class="outline-btn" onclick="closeProject()">← Back to Portfolio</button>
+    </nav>
+    <div id="projectContent" class="detail-content"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
